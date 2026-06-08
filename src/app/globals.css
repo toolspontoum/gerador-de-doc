@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --background: #eef3f8;
+  --foreground: #1a1f2e;
+  --card: #ffffff;
+  --border: #d4e0eb;
+  --primary: #1e5a8a;
+  --primary-hover: #16456a;
+  --primary-light: #e8f2f8;
+  --primary-ring: rgba(30, 90, 138, 0.15);
+  --accent: #2d7ab8;
+  --shadow-card: 0 4px 24px rgba(30, 90, 138, 0.08);
+}
+
+body {
+  background: linear-gradient(160deg, #eef3f8 0%, #f8fafc 45%, #e8f0f7 100%);
+  background-attachment: fixed;
+  color: var(--foreground);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  min-height: 100vh;
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
